@@ -1,6 +1,7 @@
 ## Below is a EER representation of the MongoDB used during this project 
 
-![Iteration3 drawio](https://github.com/COS301-SE-2023/Event-Participation-Trends/assets/94452692/63c023ea-2b57-42a4-8790-85f264a19c55)
+![image](https://github.com/COS301-SE-2023/Event-Participation-Trends/assets/94452692/36994e3f-23e4-4a39-be8f-6484b6b0a046)
+
 
 ## Below is a Representation of this DB as collections and documents 
 ```
@@ -44,15 +45,9 @@
 	"TEMP_DEVICE_BUFFER":[
 		"0":{
 			"BTID":"00:11:22:33:FF:EE",
-		        "TimeStamp1": "08:15:00",
-			"x1": 10,
-			"y1": 20,
-			"TimeStamp2": "08:15:05",
-			"x2": 12,
-			"y2": 17,
-			"TimeStamp3": "08:15:02",
-			"x3": 13,
-			"y3": 19,
+			"SensorId":1
+			"TimeStamp": "08:15:00",
+			"SignalStrenght": 0.9
 			}
 		]
 }
