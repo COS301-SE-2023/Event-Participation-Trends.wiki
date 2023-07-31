@@ -1,5 +1,11 @@
 # Technical Installtion Manual - Event Participation Trends
 
+Our system consists of four main components, each playing a critical role in its seamless operation. At its heart, we have the API, a robust backend service that runs on the highly reliable PM2 process manager, ensuring exceptional performance and high availability. The frontend, served using the efficient Nginx web server and reverse proxy, delivers a smooth and responsive user experience, effortlessly handling client requests and forwarding them to the API.
+
+For data storage, we rely on MongoDB, a flexible NoSQL database that efficiently manages structured and unstructured data, allowing us to handle vast amounts of information effortlessly. To enable real-time communication and data exchange, our system employs the Mosquitto MQTT server, a lightweight message broker that facilitates fast and reliable messaging through the publish-subscribe pattern.
+
+In line with our unwavering commitment to security, every component of our system employs SSL/TLS encryption protocols. This ensures that all data transfers, communications, and interactions are safeguarded against potential threats and unauthorized access, making our system a fortified fortress for your valuable data. With an emphasis on efficiency, scalability, and unparalleled security, our system stands ready to cater to a myriad of applications, offering you a truly innovative and dependable solution.
+
 # Development setup (Easy)
 ## Prerequisites
 To get your development environment setup and ready to use, it is assumed that you have the following
