@@ -241,6 +241,7 @@ The menuconfig has a section with the name `EventParticipationTrends` where you 
 
 ## A list of options for a minimal setup
 
+|Setting|Description|
 |---|---|
 |Router SSID|The SSID of the Access Point that the sensors should use to transmit data|
 |Router password|The password of the Access Point mentioned above|
