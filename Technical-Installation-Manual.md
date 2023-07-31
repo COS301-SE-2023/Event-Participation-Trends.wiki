@@ -265,3 +265,5 @@ Some other common settings that could be helpful to adjust (They might have diff
 |CPU frequency|160Mhz|Because faster is better (usually, could increase amount of devices detected)|
 
 Also ensure that certificate bundles are attached, and that they have support for your certificate authority. Otherwise neither MQTT nor OTA updates will work.
+
+If you are setting up OTA, ensure that partitions.csv is specified when using custom partitions, refer to Espressif's documentation regarding the details
