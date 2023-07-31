@@ -264,4 +264,4 @@ Some other common settings that could be helpful to adjust (They might have diff
 |Data Destination 2|CDC|Allows easy debugging using the USB-port instead of needing a USB-UART converter|
 |CPU frequency|160Mhz|Because faster is better (usually, could increase amount of devices detected)|
 
-Also ensure that certificate bundles are attached, and that they have support for you certificate authority. Otherwise neither MQTT or OTA updates will work.
+Also ensure that certificate bundles are attached, and that they have support for your certificate authority. Otherwise neither MQTT or OTA updates will work.
