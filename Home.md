@@ -24,3 +24,6 @@ We chose Angular for its Typescript support, component based architecture that a
 
 #### Backend
 
+For our backend, we have opted to use NestJs.
+
+We chose NestJs for its Typescript support, CQRS architecture, dependency injection and middleware software. This allows us to implement role-based authentication by adding guards to all of our endpoints.
