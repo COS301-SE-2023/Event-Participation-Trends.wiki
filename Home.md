@@ -38,3 +38,7 @@ We chose NestJs for its Typescript support, CQRS architecture, dependency inject
 #### Database
 
 For our database, we chose MongoDB for its document-based storage, allowing for the efficient storage and retrieval of large amounts of simple data, which is a perfect fit for a large amount of device id's and positions begin saved every second in this poject.
+
+#### Hardware
+
+We have chosen the ESP32 C3 microcomputers for use as Wi-Fi sensors in our system. This is due to their being low cost and they do not consume much energy. These ESP's are able to pick up Wi-Fi signal strength while being connected to another access point, allowing us to send data while detecting devices.
