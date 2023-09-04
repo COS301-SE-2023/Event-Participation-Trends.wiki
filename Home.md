@@ -15,6 +15,7 @@ The Event-Participation-Trends project uses the Wi-Fi signals emitted by cell-ph
 ## Table of Contents
 
 - [Architecture](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Architecture)
+- [Tech Stack](The-Tech-Stack)
 
 ***
 
