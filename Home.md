@@ -8,9 +8,13 @@
 
 ***
 
-Events and expos are fantastic opportunities to bring people together around a common cause or interest. In most cases it would be helpful for participants to see points-of-interest and plan out how they want to get most out of the time they have available with the amazing exhibitions.
+The Event-Participation-Trends project uses the Wi-Fi signals emitted by cell-phones and strategically placed Wi-Fi sensors, to track participants at an event. This allows the manager of an event to identify hot-spots and bottlenecks in the layout of an event by using generated heatmaps of users at the event, to better plan for future events.
 
-With the always-online nature of modern devices, it has become more feasible to capture trends in participation and movement patterns of people in event spaces. This project aims to visualize the movement of groups of people within an event space to be used by managers of these events to plan for future events.
+***
+
+## Table of Contents
+
+- [Architecture](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Architecture)
 
 ***
 
