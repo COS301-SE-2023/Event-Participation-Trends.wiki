@@ -11,8 +11,8 @@ Method: GET
 Path: api/user/getAllUsers  
 Query Parameters: None  
 Role: ADMIN  
-Use: Retuns an array of all users ,of all roles, in the system.
-#### Response
+Use: Retuns an array of all users ,of all roles, in the system.  
+__Response__
 ```
 {
     "users": [
@@ -34,7 +34,7 @@ Method: POST
 Path: api/user/updateUserRole  
 Role: ADMIN  
 Use: Used to update a user's role, using their email.  
-#### Request
+__Request__  
 Note: UpdatedRole == 'manager' | 'viewer' | 'admin', status == "success" | "failure"
 ```
 {
@@ -45,7 +45,7 @@ Note: UpdatedRole == 'manager' | 'viewer' | 'admin', status == "success" | "fail
         }
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -56,8 +56,8 @@ Method: GET
 Path: api/user/getRole  
 Role: VIEWER  
 Query Parameters: None   
-Use: used to get a users role.  
-#### Response
+Use: used to get a users role.    
+__Response__  
 Note: userRole == 'manager' | 'viewer' | 'admin' 
 ```
 {
@@ -70,8 +70,8 @@ Method: GET
 Path: api/user/getUserName  
 Role: VIEWER  
 Query Parameters: None  
-Use: Used to get a users username, as registered in their google account.
-#### Response
+Use: Used to get a users username, as registered in their google account.  
+__Response__
 ```
 {
     "username": "ExampleUserName"
@@ -84,7 +84,7 @@ Path: api/user/getProfilePicUrl
 Role: VIEWER  
 Query Parameters: None  
 Use: Used to get a url to a users profile image, as registered in their google account.  
-#### Response
+__Response__
 ```
 {
     "url": "ExampleUrl"
@@ -96,7 +96,7 @@ Path: api/user/getFullName
 Role: VIEWER  
 Query Parameters: None  
 Use: Used to get a users full name and surname as registered in their google account.  
-#### Response
+__Response__  
 ```
 {
     "fullName": "firstname lastname"
@@ -108,7 +108,7 @@ Path: api/user/getEmail
 Role: VIEWER  
 Query Parameters: None  
 Use: used to get a users email address as registered in their google account.  
-#### Response
+__Response__
 ```
 {
     "email": "ExampleEmail"
@@ -123,8 +123,8 @@ Use: used to get a users email address as registered in their google account.
 Method: POST  
 Path: api/event/createEvent  
 Role: MANAGER  
-Use: Used to create an event.
-#### Request
+Use: Used to create an event.  
+__Request__  
 status == "success" | "failure"
 ```
 {   
@@ -136,7 +136,7 @@ status == "success" | "failure"
     "PublicEvent": true
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -147,15 +147,15 @@ status == "success" | "failure"
 Method: POST  
 Path: api/event/deleteEvent  
 Role: MANAGER  
-Use: Used by a manager to delete an event.  
-#### Request
-Note: status == "success" | "failure"
+Use: Used by a manager to delete an event.    
+__Request__  
+Note: status == "success" | "failure"  
 ```
 {
     "eventId": "ExampleEventId"
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -167,7 +167,7 @@ Method: GET
 Path: api/event/getAllEventCategories  
 Role: VIEWER  
 Use: Used by a viewer to access all the different event categories in the system.
-#### Response
+__Response__
 ```
 {
     "categories": 
@@ -184,8 +184,8 @@ Method: GET
 Path: api/event/getAllEvents  
 Role: VIEWER  
 Query Parameters: None
-Use: Returns all events, publically accessible- and not publically accessible events.
-#### Response
+Use: Returns all events, publically accessible- and not publically accessible events.  
+__Response__  
 ```
 {
      "events": [
@@ -225,8 +225,8 @@ Method: GET
 Path: api/event/getEvent?eventId=ExampleEventId  
 Role: MANAGER  
 Query Parameters: eventId: the desired event's id
-Use: Returns the given event's details.
-#### Response
+Use: Returns the given event's details.  
+__Response__
 ```
 {
      "event":
@@ -265,8 +265,8 @@ Use: Returns the given event's details.
 Method: GET  
 Path: api/event/getManagedEvents  
 Role: MANAGER  
-Use: Used to return all events managed by the given manager. 
-#### Response
+Use: Used to return all events managed by the given manager.   
+__Response__
 ```
 {
      "events": [
@@ -306,8 +306,8 @@ Method: GET
 Path: api/event/getAllActiveEvents  
 Role: VIEWER  
 Query Parameters: None
-Use: Returns all active/ongoing events, publically accessible- and not publically accessible events.
-#### Response
+Use: Returns all active/ongoing events, publically accessible- and not publically accessible events.  
+__Response__
 ```
 {
      "events": [
@@ -346,15 +346,15 @@ Use: Returns all active/ongoing events, publically accessible- and not publicall
 Method: POST  
 Path: api/event/sendViewRequest  
 Role: VIEWER  
-Use: Used by a viewer to request access to a not publically accessible event.
-#### Request
+Use: Used by a viewer to request access to a not publically accessible event.  
+__Request__  
 Note: status == "success" | "failure"
 ```
 {   
 	"eventId": "ExampleId"
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -365,8 +365,8 @@ Note: status == "success" | "failure"
 Method: POST  
 Path: api/event/declineViewRequest   
 Role: MANAGER  
-Use: Used by a manager to deny a viewer's request to view an event they manage.
-#### Request
+Use: Used by a manager to deny a viewer's request to view an event they manage.  
+__Request__  
 Note: status == "success" | "failure"
 ```
 {   
@@ -374,7 +374,7 @@ Note: status == "success" | "failure"
 	"eventId": "ExampleEventId"
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -385,8 +385,8 @@ Note: status == "success" | "failure"
 Method: POST  
 Path: api/event/acceptViewRequest    
 Role: MANAGER  
-Use: Used by a manager to accept a viewer's request to view an event they manage.
-#### Request
+Use: Used by a manager to accept a viewer's request to view an event they manage.  
+__Request__  
 Note: status == "success" | "failure"
 ```
 {   
@@ -394,7 +394,7 @@ Note: status == "success" | "failure"
 	"eventId": "ExampleEventId"
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -406,8 +406,8 @@ Method: GET
 Path: api/event/getAllViewRequests?eventId=ExampleEventId    
 Role: MANAGER  
 Query Parameters: eventId  
-Use: Used by a manager to get all view requests made to their event.
-#### Response
+Use: Used by a manager to get all view requests made to their event.  
+__Response__
 ```
 {
      "users": [
@@ -435,8 +435,8 @@ Use: Used by a manager to get all view requests made to their event.
 Method: GET  
 Path: api/event/getAllViewingEvents    
 Role: VIEWER  
-Use: Used to get all event's details viewed by the Viewer.
-#### Response
+Use: Used to get all event's details viewed by the Viewer.   
+__Response__
 ```
 {   
 	 "events": [
@@ -475,8 +475,8 @@ Use: Used to get all event's details viewed by the Viewer.
 Method: POST  
 Path: api/event/removeViewerFromEvent    
 Role: MANAGER  
-Use: Used by a manager to revoke a viewers privilege to view an event.
-#### Request
+Use: Used by a manager to revoke a viewers privilege to view an event.  
+__Request__  
 Note: status == "success" | "failure"
 ```
 {   
@@ -484,7 +484,7 @@ Note: status == "success" | "failure"
 	"eventId": "ExampleEventId"
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -495,8 +495,8 @@ Note: status == "success" | "failure"
 Method: POST  
 Path: api/event/updateEventDetails    
 Role: MANAGER  
-Use: Used by a manager to revoke a viewers privilege to view an event.
-#### Request
+Use: Used by a manager to revoke a viewers privilege to view an event.  
+__Request__  
 Note: status == "success" | "failure" , 
 StartDate, EndDate, Category, Location, PublicEvent are optional parameters and if they are present they will be updated if they are not they will not be updated.
 ```
@@ -511,7 +511,7 @@ StartDate, EndDate, Category, Location, PublicEvent are optional parameters and 
     }
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -522,8 +522,8 @@ StartDate, EndDate, Category, Location, PublicEvent are optional parameters and 
 Method: POST  
 Path: api/event/updateEventFloorlayout   
 Role: MANAGER  
-Use: Used by a manager to update a given event's FloorLaout.
-#### Request
+Use: Used by a manager to update a given event's FloorLaout.  
+__Request__  
 Note: status == "success" | "failure"
 ```
 {   
@@ -543,8 +543,8 @@ Method: GET
 Path: api/event/getEventFloorLayout?eventId=ExampleEventId  
 Role: VIEWER  
 Query Parameters: eventId: The Id of the desired event.  
-Use: Used by a viewer to get the floor layout of an event.
-#### Response
+Use: Used by a viewer to get the floor layout of an event.  
+__Response__
 ```
 {
     "floorlayout": "JSON representation of floor layout"
@@ -555,8 +555,8 @@ Use: Used by a viewer to get the floor layout of an event.
 Method: POST  
 Path: api/event/uploadFloorlayoutImage  
 Role: MANAGER      
-Use: User by a manager to upload an image(s) to serve as the event floor layout background onto which other event items (stalls, sensores, walls) can be place in the Floor layout Editor.
-#### Request
+Use: User by a manager to upload an image(s) to serve as the event floor layout background onto which other event items (stalls, sensores, walls) can be place in the Floor layout Editor.  
+__Request__  
 Note: Prepend the encoded Base64 string with the apt prefix below   
 ```
     jpeg: 'data:image/jpeg;base64,',   
@@ -580,7 +580,7 @@ Note: Prepend the encoded Base64 string with the apt prefix below
     }
 }
 ```
-#### Request
+__Request__  
 status == "success" | "failure"  
 ```
 {
@@ -592,8 +592,8 @@ status == "success" | "failure"
 Method: POST  
 Path: api/event/updateEventFloorlayoutImage  
 Role: MANAGER      
-Use: User by a manager to update an floorlayout image, details.
-#### Request
+Use: User by a manager to update an floorlayout image, details.  
+__Request__  
 Note: Prepend the encoded Base64 string with the apt prefix as shown above.  
 imageScale, imageType, imgBase64, imageObj are optional parameters if they are present they will be updated if they are not they will not be updated.
 ```
@@ -606,7 +606,7 @@ imageScale, imageType, imgBase64, imageObj are optional parameters if they are p
     "imageObj": "temp",
 }
 ```
-#### Response
+__Response__
 status == "success" | "failure"  
 ```
 {
@@ -618,8 +618,8 @@ status == "success" | "failure"
 Method: POST  
 Path: api/event/removeFloorlayoutImage  
 Role: MANAGER  
-Use: Used by a manager to delete a floorlayout image associated with an event.
-#### Request
+Use: Used by a manager to delete a floorlayout image associated with an event.  
+__Request__  
 Note: status == "success" | "failure"
 ```
 {
@@ -627,7 +627,7 @@ Note: status == "success" | "failure"
     "imageId": "ExampleId"
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -639,8 +639,8 @@ Method: GET
 Path: api/event/getFloorLayoutImage?eventId=ExampleEventId  
 Role: VIEWER  
 Query Parameters: eventId: the event Id of the desired event  
-Use: Used by a viewer to get the previously uploaded (by a manager) floor layout image of an event. Note that the image is encoded in Base64
-#### Response
+Use: Used by a viewer to get the previously uploaded (by a manager) floor layout image of an event. Note that the image is encoded in Base64  
+__Response__ 
 ```
 {
     {
@@ -666,8 +666,8 @@ Method: GET
 Path: api/event/getEventDevicePosition?eventId=ExampleEventId&startTime=ExampleStartTime&endTime=ExampleEndTime  
 Role: MANAGER   
 Query Parameters: eventId: the event id of the desired event, startTime and endTime of the time interval, as strings.  
-Use: Used by a manager to set the device positions for a certain time interval.
-#### Response
+Use: Used by a manager to set the device positions for a certain time interval.  
+__Response__
 ```
 {
     "positions": [
@@ -686,8 +686,8 @@ Method: GET
 Path: api/event/getEventStatistics?eventId=ExampleEventId   
 Role: MANAGER  
 Query Parameters: eventId: the event id of the desired event.  
-Use: Used by a manager to set the device positions for a certain time interval.
-#### Response
+Use: Used by a manager to set the device positions for a certain time interval.  
+__Response__  
 ```
 {
     "total_attendance": 1000
@@ -711,8 +711,8 @@ Use: Used by a manager to set the device positions for a certain time interval.
 Method: POST  
 Path: api/global/createGlobal  
 Role: MANAGER  
-Use: Used by a manager to set globally accessible data, i.e. data accessible across events.
-#### Request
+Use: Used by a manager to set globally accessible data, i.e. data accessible across events.  
+__Request__  
 Note: status == "success" | "failure",  
 AttributeName and AttributeValue can be any attribute name, if AttributeName is already present it will be overwritten.
 ```
@@ -720,7 +720,7 @@ AttributeName and AttributeValue can be any attribute name, if AttributeName is 
 	"AttributeName": "AttributeValue"
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
@@ -733,7 +733,7 @@ Path: api/global/getGlobal?AttributeName=true
 Role: MANAGER  
 Query Parameters: AttributeName is the name of the global attribute to access  
 Use: Used by a manager to get globally accessible data, i.e. data accessible across events.
-#### Response
+__Response__
 ```
 {
     "AttributeName": "AttributeValue"
