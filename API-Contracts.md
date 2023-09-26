@@ -1,4 +1,4 @@
-## Important notes
+=## Important notes
 1. Many endpoints used data passed to them through a jwt to extract things like email addresses ext. Hence ensure that a valid jwt is provided in a header to the API.  
 2. All endpoints are guarded by a CSRF token that must be passed to the endpoints being called.  
 3. All endpoints have Rolebased Authentication Active as such the requester must have the specified Role to access the endpoints.  
@@ -531,7 +531,7 @@ Note: status == "success" | "failure"
     "floorlayout": "{'sensort':10, 'stalls':10}"
 }
 ```
-#### Response
+__Response__
 ```
 {
     "status": "success"
