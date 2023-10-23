@@ -5,6 +5,8 @@
 | Testing Policy | [Testing-Policy](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Testing-Policy) |
 | Tools used for Project Management | [Link](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Project-Management) |
 | User Manual | [Link](https://docs.google.com/document/d/1_cKCrhkL_yB80d10c_E82UGZVLFnSZI2S8DJMGUVsJ0/edit?usp=sharing) |
+| Team Profiles | [About Us](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/About-Us)
+| Video Demo | TODO |
 | Project Summary | TODO |
 | Video Advertisement | TODO |
 | Research | TODO |
