@@ -45,8 +45,8 @@ Using the ratio-based trilateration method along with the Kalman-Filter, we were
 us to choose this method as our positioning service, which was afterward implemented in TypeScript.
 
 # References
-Author : Shixun Wu, Wenxian Huang, Min Li and Kai Xu,
-Title :  A Novel RSSI Fingerprint Positioning Method Based on Virtual AP and Convolutional Neural Network,
-Journal : IEEE SENSORS JOURNAL, VOL. 22, NO. 7,
-Year : APRIL 1, 2022,
-Link : https://ieeexplore.ieee.org/abstract/document/9718215,
+- Author : Shixun Wu, Wenxian Huang, Min Li and Kai Xu,
+- Title :  A Novel RSSI Fingerprint Positioning Method Based on Virtual AP and Convolutional Neural Network,
+- Journal : IEEE SENSORS JOURNAL, VOL. 22, NO. 7,
+- Year : APRIL 1, 2022,
+- Link : https://ieeexplore.ieee.org/abstract/document/9718215,
