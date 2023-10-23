@@ -2,9 +2,9 @@ Our project is a Web-based application which any user can find and use simply by
 
 If mobile users prefer seeing our application as a normal app-icon on their mobile device’s home screen they can follow the instructions below to add the website as a shortcut to their mobile device's home screen.
 
-***Important Note: If you are a manager of an event, our product will feature a built-in floorplan editor and thus, to ensure great user experience, we recommend using a device with a larger screen size e.g. laptops or desktops.***
+***Important Note: If you are a manager of an event or an administrator, our product will feature a built-in floorplan editor and thus, to ensure great user experience, we recommend using a device with a larger screen size e.g. laptops or desktops.***
 
-## Instructions to download/install our product on your mobile device:
+## Instructions to download/install our product on your mobile device
 - [Apple Users](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/_new#apple-users)
 - [Android Users](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/_new#android-users)
 
