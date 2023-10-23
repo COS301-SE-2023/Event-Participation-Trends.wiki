@@ -9,7 +9,7 @@
 | Video Demo | TODO |
 | Project Summary | TODO |
 | Video Advertisement | TODO |
-| Research | TODO |
+| Research | [Link](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Research) |
 | Deployed Instance | [ept](https://eventparticipationtrends.co.za)
 | System Tutorial | TODO |
 | Installation Instructions | TODO |
