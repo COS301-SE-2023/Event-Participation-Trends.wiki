@@ -1,8 +1,8 @@
 | Description                       | Link                                                                                                     |
 | --------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Requirements and Design Document | [System Requirements](System-Requirements) |
+| Requirements and Design Document | [System Requirements](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/System-Requirements) |
 | Coding Standards Document | [Link](https://www.notion.so/Coding-Standards-7b82311f246d445c835abcd739321909?pvs=4) |
-| Testing Policy | TODO |
+| Testing Policy | [Testing-Policy](T[esting-Policy](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Testing-Policy)) |
 | Tools used for Project Management | TODO |
 | User Manual | [Link](https://docs.google.com/document/d/1_cKCrhkL_yB80d10c_E82UGZVLFnSZI2S8DJMGUVsJ0/edit?usp=sharing) |
 | Project Summary | TODO |
