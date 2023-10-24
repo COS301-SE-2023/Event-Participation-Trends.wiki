@@ -2,7 +2,7 @@
 
 ![ept_logo](https://github.com/COS301-SE-2023/Event-Participation-Trends/assets/88578565/246ce6dd-d562-4a14-9b2d-f7b67e93de73)
 
-# Event-Participation-Trends
+# [Event-Participation-Trends](https://eventparticipationtrends.co.za)
 
 </div>
 
@@ -18,6 +18,8 @@ The Event-Participation-Trends project uses the Wi-Fi signals emitted by cell-ph
 - [Tech Stack](#The-Tech-Stack)
 - [API Contracts](API-Contracts)
 - [System Requirements](System-Requirements)
+- [Positioning System Research](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Research)
+- [About Us](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/About-Us)
 
 ***
 
