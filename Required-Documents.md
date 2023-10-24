@@ -8,7 +8,7 @@
 | Team Profiles | [About Us](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/About-Us)
 | Video Demo | [Link](https://drive.google.com/file/d/1Kx-HUwBfDd2w10Szd7Wj_-Tlg1EPrHZA/view?usp=sharing) |
 | Project Summary | TODO |
-| Video Advertisement | TODO |
+| Video Advertisement | [Link](https://drive.google.com/file/d/1ni3Fx2fakAl64xhrAkZ9HaAdKud41DZp/view?usp=sharing) |
 | Research | [Link](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Research) |
 | Deployed Instance | [ept](https://eventparticipationtrends.co.za)
 | System Tutorial | [Link](https://drive.google.com/file/d/1ro1HYU8_tx5dbX2oyRLKkQcpuxFjG8A9/view?usp=sharing) |
