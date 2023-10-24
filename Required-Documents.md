@@ -7,7 +7,7 @@
 | User Manual | [Link](https://docs.google.com/document/d/1_cKCrhkL_yB80d10c_E82UGZVLFnSZI2S8DJMGUVsJ0/edit?usp=sharing) |
 | Team Profiles | [About Us](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/About-Us)
 | Video Demo | [Link](https://drive.google.com/file/d/1Kx-HUwBfDd2w10Szd7Wj_-Tlg1EPrHZA/view?usp=sharing) |
-| Project Summary | TODO |
+| Project Summary | [Link](https://docs.google.com/presentation/d/1LnFbct79ynXbinV1JJ-csjIqsrz5dV5a5h1yGcESESs/edit?usp=sharing) |
 | Video Advertisement | [Link](https://drive.google.com/file/d/1ni3Fx2fakAl64xhrAkZ9HaAdKud41DZp/view?usp=sharing) |
 | Research | [Link](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Research) |
 | Deployed Instance | [ept](https://eventparticipationtrends.co.za)
