@@ -12,5 +12,5 @@
 | Research | [Link](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Research) |
 | Deployed Instance | [ept](https://eventparticipationtrends.co.za)
 | System Tutorial | TODO |
-| Installation Instructions | TODO |
+| Installation Instructions | [Link](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Installation-instructions-(Mobile-users)) |
 | Participation Instructions | [Link](https://github.com/COS301-SE-2023/Event-Participation-Trends/wiki/Development-Participation) |
